@@ -2,6 +2,14 @@ Welcome to the sonar-sandbox wiki!
 
 # Hardware
 
+### Shopping List
+
+| Name | Description | Cost (£)|
+|------|-------------|---------|
+| Cirrus Logic CS5368-CQZ | 8-Channel ADC | 14.36   |
+| Raspberry Pi B | DSP | 33.64 |
+|Total| 3|
+
 ## Microphone
 
 ## Preamp
