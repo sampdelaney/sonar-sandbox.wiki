@@ -1,5 +1,13 @@
 Welcome to the sonar-sandbox wiki!
 
+# Goals
+The primary goal of the Sonar Sandbox is aid the education of some the basic principles of the transmission of sound and how it can be used to resolve direction, range, and even classification (i.e. what's making that noise).
+
+# Seeding the Design
+Given the most complex feat of engineering we want to demonstrate is beam forming, we're looking at some array of receivers. Demonstrations in water tend to be quite boring since the speed of sound in water is too fast to keep demonstrations small enough to fit in a classroom. The speed of sound air is much slower and therefore makes everything smaller.
+
+Arbitrarily, we want the array to be no longer than a 30cm ruler, and start off with 8 elements, giving an element spacing of 0.3/(8-1) = 0.043, so around 4cm. 
+ 
 # Hardware
 
 ### Shopping List
